@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(extract-text \"C:\\\\Users\\\\sylen\\\\Downloads\\\\AI_Guide_for_bros \\(2\\).docx\")",
+      "Bash(pandoc \"C:\\\\Users\\\\sylen\\\\Downloads\\\\AI_Guide_for_bros \\(2\\).docx\" -t markdown)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

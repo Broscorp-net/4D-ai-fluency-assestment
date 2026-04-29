@@ -1,0 +1,6 @@
+.env
+*.env
+history.json
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
